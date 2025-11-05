@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Netflix Clone — Local</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">NETFLIX</div>
+    <nav>
+      <ul>
+        <li>Home</li>
+        <li>TV Shows</li>
+        <li>Movies</li>
+        <li>New & Popular</li>
+        <li>My List</li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <h1 id="hero-title">Featured</h1>
+        <p id="hero-desc">A responsive Netflix-style UI demo using local images.</p>
+        <div class="buttons">
+          <button class="btn play">▶ Play</button>
+          <button class="btn info">ℹ More Info</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROW: Trending -->
+    <section class="movie-section">
+      <h2>Trending Now</h2>
+      <div class="movie-row">
+        <button class="row-arrow row-prev" data-target="trending" aria-label="Previous">‹</button>
+        <div class="movie-container" id="trending" tabindex="0" aria-label="Trending movies"></div>
+        <button class="row-arrow row-next" data-target="trending" aria-label="Next">›</button>
+      </div>
+    </section>
+
+    <!-- ROW: Top Picks -->
+    <section class="movie-section">
+      <h2>Top Picks</h2>
+      <div class="movie-row">
+        <button class="row-arrow row-prev" data-target="top-picks" aria-label="Previous">‹</button>
+        <div class="movie-container" id="top-picks" tabindex="0" aria-label="Top picks movies"></div>
+        <button class="row-arrow row-next" data-target="top-picks" aria-label="Next">›</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- script -->
+  <script src="script.js"></script>
+</body>
+</html>
